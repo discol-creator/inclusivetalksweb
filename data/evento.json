@@ -8,7 +8,11 @@
     "fechaCorta": "04 dic · Medellín",
     "lugar": "Salón Azul, CC Premium Plaza",
     "ciudad": "Medellín",
-    "ejes": ["Curiosidades", "Tips", "Debate"],
+    "ejes": [
+      "Curiosidades",
+      "Tips",
+      "Debate"
+    ],
     "cta": "Regístrate"
   },
   "organiza": {
@@ -17,6 +21,21 @@
     "logoSobreOscuro": "assets/logos/discapacidad-colombia-blanco.svg"
   },
   "conferencistas": [
+    {
+      "id": "yasneidy-penaranda",
+      "nombre": "Yasneidy Peñaranda",
+      "cargo": "Fundadora de FUERTE · Deportista para arquera",
+      "eje": "Curiosidades",
+      "tema": "Apuntar sin límites: curiosidades del para tiro con arco",
+      "bio": "Encontró en el tiro con arco su propósito. Hoy es medallista parapanamericana y fundadora de FUERTE, una marca con causa.",
+      "foto": "assets/fotos/yasneidy-penaranda.jpg",
+      "fotoAlt": "Foto de Yasneidy Peñaranda",
+      "logo": "assets/logos/fuerte.svg",
+      "logoAlt": "FUERTE",
+      "logoFondo": "claro",
+      "slidePng": "slides/png/slide-yasneidy-penaranda.png",
+      "slideHtml": "slides/html/slide-yasneidy-penaranda.html"
+    },
     {
       "id": "sara-munera",
       "nombre": "Sara Múnera",
@@ -31,6 +50,37 @@
       "logoFondo": "claro",
       "slidePng": "slides/png/slide-sara-munera.png",
       "slideHtml": "slides/html/slide-sara-munera.html"
+    },
+    {
+      "id": "estefanel-gutierrez",
+      "nombre": "Estefanel Gutiérrez",
+      "cargo": "Representante a la Cámara · Atlántico",
+      "eje": "Debate",
+      "tema": "Discapacidad en la ley: un sistema, una red de cuidados y un fondo con reglas claras",
+      "bio": "De La Manga a la Cámara, con una idea fija: una oportunidad puede cambiar una vida. Hoy la defiende desde la agenda de discapacidad.",
+      "foto": "assets/fotos/estefanel-gutierrez.jpg",
+      "fotoAlt": "Foto de Estefanel Gutiérrez",
+      "logo": "assets/logos/estefanel-congresista-blanco.svg",
+      "logoAlt": "Estefanel Congresista",
+      "logoFondo": "oscuro",
+      "slidePng": "slides/png/slide-estefanel-gutierrez.png",
+      "slideHtml": "slides/html/slide-estefanel-gutierrez.html"
+    },
+    {
+      "id": "harvy-correa",
+      "nombre": "Harvy Correa",
+      "cargo": "Consultor · Universidad EAFIT",
+      "eje": "Debate",
+      "tema": "Estructurar para avanzar: claves de un proyecto que funciona en cualquier sector",
+      "bio": "Ingeniero que construye soluciones con las comunidades, no solo para ellas. Hoy lo hace desde la transición energética en EAFIT.",
+      "bioDetallada": "Ingeniero mecánico, especialista en Gerencia de Diseño de Producto y magíster en Ingeniería con énfasis en diseño y sostenibilidad. Es consultor de la Universidad EAFIT y del Proyecto VENTO (Convocatoria 951 de Minciencias), donde aporta al análisis territorial, la apropiación social del conocimiento y la viabilidad técnica y social de la energía eólica en Colombia. Entre 2019 y 2023 fue consultor de la alianza ENERGETICA2030, y entre 2014 y 2018 dirigió proyectos en LACCEI, coordinando la conferencia internacional que se realiza cada año en distintos países del continente. Fue profesor de cátedra y coordinador logístico del Centro de Educación Continua de EAFIT. Hoy coordina procesos de relacionamiento con comunidades, construcción participativa de soluciones y divulgación de resultados que impulsan la transformación territorial y la innovación social.",
+      "foto": "assets/fotos/harvy-correa.jpg",
+      "fotoAlt": "Foto de Harvy Correa",
+      "logo": null,
+      "logoAlt": null,
+      "logoFondo": null,
+      "slidePng": "slides/png/slide-harvy-correa.png",
+      "slideHtml": "slides/html/slide-harvy-correa.html"
     },
     {
       "id": "nicolas-rodriguez",
@@ -48,25 +98,45 @@
       "slideHtml": "slides/html/slide-nicolas-rodriguez.html"
     },
     {
-      "id": "estefanel-gutierrez",
-      "nombre": "Estefanel Gutiérrez",
-      "cargo": "Representante a la Cámara · Atlántico",
-      "eje": "Debate",
-      "tema": "Discapacidad en la ley: un sistema, una red de cuidados y un fondo con reglas claras",
-      "bio": "De La Manga a la Cámara, con una idea fija: una oportunidad puede cambiar una vida. Hoy la defiende desde la agenda de discapacidad.",
-      "foto": "assets/fotos/estefanel-gutierrez.jpg",
-      "fotoAlt": "Foto de Estefanel Gutiérrez",
-      "logo": "assets/logos/estefanel-congresista-blanco.svg",
-      "logoAlt": "Estefanel Congresista",
+      "id": "francisco-barragan",
+      "nombre": "Francisco Barragán",
+      "cargo": "Fundador · Discapacidad Colombia",
+      "eje": null,
+      "tema": "Construir desde adentro: cómo nacieron Discapacidad Colombia e Inclusive Talks",
+      "bio": "Ingeniero de sistemas formado en Innovación Social en la Universidad de Salamanca. En 2013 subió por primera vez a un escenario, Campus Party Ecuador, para hablar de tecnología para la discapacidad. Desde entonces ha llevado esa causa a startups, universidades, gobiernos, hasta el Congreso. Hoy lidera Discapacidad Colombia, la organización detrás de Inclusive Talks.",
+      "foto": "assets/fotos/francisco-barragan.jpg",
+      "fotoAlt": "Foto de Francisco Barragán",
+      "logo": "assets/logos/discapacidad-colombia-blanco.svg",
+      "logoAlt": "Discapacidad Colombia",
       "logoFondo": "oscuro",
-      "slidePng": "slides/png/slide-estefanel-gutierrez.png",
-      "slideHtml": "slides/html/slide-estefanel-gutierrez.html"
+      "slidePng": "slides/png/slide-francisco-barragan.png",
+      "slideHtml": "slides/html/slide-francisco-barragan.html"
     }
   ],
   "apoyos": [
-    { "nombre": "Catherine Juvinao", "logo": "assets/logos/cathy-juvinao.svg", "logoAlt": "Catherine Juvinao", "logoFondo": "claro" },
-    { "nombre": "ACI Medellín", "logo": "assets/logos/aci-medellin.svg", "logoAlt": "ACI Medellín", "logoFondo": "claro" },
-    { "nombre": "Whee", "logo": "assets/logos/whee.svg", "logoAlt": "Whee", "logoFondo": "claro" },
-    { "nombre": "Estefanel Gutiérrez", "logo": "assets/logos/estefanel-congresista-blanco.svg", "logoAlt": "Estefanel Congresista", "logoFondo": "oscuro" }
+    {
+      "nombre": "Catherine Juvinao",
+      "logo": "assets/logos/cathy-juvinao.svg",
+      "logoAlt": "Catherine Juvinao",
+      "logoFondo": "claro"
+    },
+    {
+      "nombre": "ACI Medellín",
+      "logo": "assets/logos/aci-medellin.svg",
+      "logoAlt": "ACI Medellín",
+      "logoFondo": "claro"
+    },
+    {
+      "nombre": "Whee",
+      "logo": "assets/logos/whee.svg",
+      "logoAlt": "Whee",
+      "logoFondo": "claro"
+    },
+    {
+      "nombre": "Estefanel Gutiérrez",
+      "logo": "assets/logos/estefanel-congresista-blanco.svg",
+      "logoAlt": "Estefanel Congresista",
+      "logoFondo": "oscuro"
+    }
   ]
 }
