@@ -1731,7 +1731,7 @@ h3 { font-weight: 800; letter-spacing: -0.01em; }
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr));
   gap: clamp(1.25rem, 2.5vw, 1.75rem);
 }
 
@@ -1768,21 +1768,10 @@ h3 { font-weight: 800; letter-spacing: -0.01em; }
   .speaker:hover { transform: none; }
 }
 
-.speaker--tips      { --speaker-accent: var(--sun);   --speaker-tint: var(--sun-tint); }
-.speaker--debate    { --speaker-accent: var(--coral); --speaker-tint: var(--coral-tint); }
-.speaker--magistral { --speaker-accent: var(--blue);  --speaker-tint: var(--blue-tint); }
-
-.speaker__eje {
-  margin: 0 0 1.25rem;
-  padding: 0.35rem 0.9rem;
-  border-radius: var(--radius-pill);
-  background: var(--speaker-tint, var(--blue-tint));
-  color: var(--ink);
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
+.speaker--curiosidades { --speaker-accent: var(--sun);   --speaker-tint: var(--sun-tint); }
+.speaker--tips         { --speaker-accent: var(--coral); --speaker-tint: var(--coral-tint); }
+.speaker--debate       { --speaker-accent: var(--blue);  --speaker-tint: var(--blue-tint); }
+.speaker--independiente{ --speaker-accent: var(--ink);   --speaker-tint: var(--bg); }
 
 .speaker__photo {
   width: clamp(8.5rem, 16vw, 10rem);
@@ -1854,6 +1843,41 @@ h3 { font-weight: 800; letter-spacing: -0.01em; }
   font-size: 0.92rem;
   font-weight: 600;
 }
+
+/* ---------- Agrupacion de conferencistas por eje ---------- */
+
+.speakers-grupos {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.25rem, 4vw, 3rem);
+}
+
+.speakers-grupo__titulo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+}
+
+.speakers-grupo__punto {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--grupo-accent, var(--blue));
+  flex-shrink: 0;
+}
+
+.speakers-grupo--curiosidades  { --grupo-accent: var(--sun); }
+.speakers-grupo--tips          { --grupo-accent: var(--coral); }
+.speakers-grupo--debate        { --grupo-accent: var(--blue); }
+.speakers-grupo--independiente { --grupo-accent: var(--ink); }
 
 /* ---------- Llamado a inscribirse, repetido en cada sección ---------- */
 
